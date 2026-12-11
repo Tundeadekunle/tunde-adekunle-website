@@ -1,20 +1,18 @@
-# dependencies
-/node_modules
+node_modules/
+.next/
+out/
+build/
+dist/
+.env
+.env.local
 
-# next.js
-/.next/
-/out/
 
-# misc
-.DS_Store
-*.pem
+node_modules/
+.next/
+out/
+build/
+dist/
 
-# debug
-npm-debug.log*
-
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+.env
+.env.local
+.env.*.local
