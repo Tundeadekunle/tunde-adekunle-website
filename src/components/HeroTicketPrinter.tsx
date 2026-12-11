@@ -185,7 +185,7 @@ export function HeroTicketPrinter() {
                 <span>{variant.revisions}</span>
               </div>
               <div style={{ display: "flex", justifyContent: "space-between", color: "var(--ink-2)" }}>
-                <span>COMES BACK FOR MORE</span>
+                <span>COME BACK FOR MORE</span>
                 <span>{variant.returns}</span>
               </div>
             </div>
