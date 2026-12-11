@@ -148,7 +148,7 @@ export function LanyardBadge() {
                 }}
               >
                 <img
-                  src="/images/tunde-portrait.jpg"
+                  src="/images/tunde-adekunle.jpeg"
                   alt={SITE.fullName}
                   draggable={false}
                   style={{ width: "100%", height: "100%", objectFit: "cover" }}
