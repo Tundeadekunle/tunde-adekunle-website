@@ -94,11 +94,11 @@ export function BrandSignature({
         <span
           className="script"
           style={{
-            fontSize: dark ? 44 : 28,
-            color: dark ? "#8d75ff" : "var(--violet)",
-            lineHeight: 0.72,
-            letterSpacing: "0.01em",
-            transform: "rotate(-4deg)",
+            fontSize: dark ? 44 : 26,
+            color: dark ? "#a993ff" : "#5b3ce8",
+            lineHeight: 0.9,
+            letterSpacing: "0.02em",
+            transform: "rotate(-3deg)",
             display: "inline-block",
           }}
         >
@@ -108,11 +108,11 @@ export function BrandSignature({
           className="mono"
           style={{
             fontSize: dark ? 11 : 8.5,
-            fontWeight: 600,
-            letterSpacing: "0.26em",
+            fontWeight: 700,
+            letterSpacing: "0.24em",
             color: dark ? "#c8c4d6" : "#2e2b36",
-            marginLeft: dark ? 44 : 24,
-            marginTop: dark ? -4 : -2,
+            marginLeft: dark ? 42 : 22,
+            marginTop: dark ? 0 : 2,
           }}
         >
           ADEKUNLE
